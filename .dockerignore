@@ -1,0 +1,19 @@
+node_modules/
+build/
+.git/
+.gitignore
+.env
+.env.*
+
+# Credentials — never bake into image
+key.json
+*.key.json
+credentials.json
+service-account*.json
+
+# Dev / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.md

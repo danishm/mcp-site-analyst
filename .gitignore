@@ -1,0 +1,18 @@
+node_modules/
+build/
+*.js.map
+
+# Credentials - NEVER commit these
+*.key.json
+key.json
+credentials.json
+service-account*.json
+
+# Environment
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
